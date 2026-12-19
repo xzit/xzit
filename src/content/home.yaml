@@ -63,3 +63,6 @@ content:
                 - Prisma ORM
                 - PostgreSQL
                 - Better Auth
+  - discriminant: posts
+    value:
+      title: Writing
